@@ -1,0 +1,19 @@
+{
+  "name": "hw-k8s-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small API that runs in a local kind cluster",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

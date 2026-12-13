@@ -1,0 +1,15 @@
+{
+  "name": "20-postgres-listen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PostgreSQL LISTEN / NOTIFY demo",
+  "main": "listener.js",
+  "scripts": {
+    "listen": "node listener.js",
+    "notify": "node notifier.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}

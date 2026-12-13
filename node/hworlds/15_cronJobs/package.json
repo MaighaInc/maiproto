@@ -1,0 +1,14 @@
+{
+  "name": "15_cronJobs",
+  "version": "1.0.0",
+  "description": "Hello world: scheduled jobs with node-cron",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "node-cron": "^4.6.0"
+  }
+}

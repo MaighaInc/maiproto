@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Socket.IO chat</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+      #count { color: #0a7; font-weight: 600; }
+      ul { list-style: none; padding: 0; }
+      li { padding: 0.4rem 0.6rem; border-bottom: 1px solid #eee; }
+      form { display: flex; gap: 0.5rem; }
+      input { flex: 1; padding: 0.5rem; }
+      button { padding: 0.5rem 1rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Live chat</h1>
+    <p><span id="count">0</span> client(s) connected</p>
+
+    <form id="form">
+      <input id="text" placeholder="Type a message" autocomplete="off" />
+      <button>Send</button>
+    </form>
+
+    <ul id="list"></ul>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script>
+      const socket = io();
+      const list = document.getElementById('list');
+      const count = document.getElementById('count');
+
+      socket.on('clients', (n) => {
+        count.textContent = n;
+      });
+
+      socket.on('chat', (text) => {
+        const item = document.createElement('li');
+        item.textContent = text;
+        list.appendChild(item);
+      });
+
+      document.getElementById('form').addEventListener('submit', (event) => {
+        event.preventDefault();
+        const input = document.getElementById('text');
+        if (input.value.trim() === '') return;
+        socket.emit('chat', input.value);
+        input.value = '';
+      });
+    </script>
+  </body>
+</html>

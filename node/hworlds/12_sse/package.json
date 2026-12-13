@@ -1,0 +1,13 @@
+{
+  "name": "12_sse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Server-Sent Events hello world",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

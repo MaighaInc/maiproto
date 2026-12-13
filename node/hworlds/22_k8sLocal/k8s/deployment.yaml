@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hw-k8s-demo
+  labels:
+    app: hw-k8s-demo
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: hw-k8s-demo
+  template:
+    metadata:
+      labels:
+        app: hw-k8s-demo
+    spec:
+      containers:
+        - name: app
+          image: hw-k8s-demo:1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 3000
+          env:
+            - name: POD_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 3000
+            initialDelaySeconds: 2
+            periodSeconds: 5
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 200m
+              memory: 128Mi

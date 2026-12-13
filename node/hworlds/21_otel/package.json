@@ -1,0 +1,22 @@
+{
+  "name": "hw-otel-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenTelemetry traces sent to Jaeger",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --require ./tracing.js server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@opentelemetry/auto-instrumentations-node": "^0.84.1",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.302.0",
+    "@opentelemetry/sdk-node": "^0.302.0",
+    "express": "^5.3.0"
+  }
+}

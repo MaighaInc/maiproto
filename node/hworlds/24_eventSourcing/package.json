@@ -1,0 +1,21 @@
+{
+  "name": "hw-event-sourcing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Event sourcing on PostgreSQL: append events, then rebuild state",
+  "main": "append.js",
+  "scripts": {
+    "append": "node append.js",
+    "rebuild": "node rebuild.js",
+    "reset": "node scripts/reset.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}

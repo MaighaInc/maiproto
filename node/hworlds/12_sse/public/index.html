@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Server-Sent Events</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 36rem; margin: 2rem auto; padding: 0 1rem; }
+      button { padding: 0.5rem 1rem; margin-right: 0.5rem; }
+      #status { color: #666; }
+      li { padding: 0.3rem 0; }
+      ul { list-style: none; padding: 0; }
+    </style>
+  </head>
+  <body>
+    <h1>Server-Sent Events</h1>
+    <p>
+      <button id="start">Start</button>
+      <button id="stop">Stop</button>
+      <span id="status">stopped</span>
+    </p>
+    <ul id="list"></ul>
+
+    <script>
+      let source = null;
+      const list = document.getElementById('list');
+      const status = document.getElementById('status');
+
+      document.getElementById('start').addEventListener('click', () => {
+        if (source) return;
+        source = new EventSource('/events');
+        status.textContent = 'connected';
+
+        source.addEventListener('tick', (event) => {
+          const data = JSON.parse(event.data);
+          const item = document.createElement('li');
+          item.textContent = `tick ${data.count} — ${data.time}`;
+          list.appendChild(item);
+        });
+
+        source.onerror = () => {
+          status.textContent = 'error, try Stop then Start';
+        };
+      });
+
+      document.getElementById('stop').addEventListener('click', () => {
+        if (!source) return;
+        source.close();
+        source = null;
+        status.textContent = 'stopped';
+      });
+    </script>
+  </body>
+</html>

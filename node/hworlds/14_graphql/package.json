@@ -1,0 +1,15 @@
+{
+  "name": "14_graphql",
+  "version": "1.0.0",
+  "description": "Hello world: Apollo GraphQL server with one query and one mutation",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@apollo/server": "^4.13.0",
+    "graphql": "^16.15.0"
+  }
+}

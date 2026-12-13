@@ -1,0 +1,14 @@
+{
+  "name": "10_redis_pubsub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Redis publish/subscribe hello world",
+  "main": "sub.js",
+  "scripts": {
+    "sub": "node sub.js",
+    "pub": "node pub.js"
+  },
+  "dependencies": {
+    "redis": "^6.4.0"
+  }
+}
