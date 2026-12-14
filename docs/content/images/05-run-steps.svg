@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="Four steps to run any sample: open the folder, install, start, open the page">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect width="900" height="300" fill="#ffffff"/>
+  <text x="450" y="55" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1f2328" text-anchor="middle">Every sample uses the same four steps</text>
+
+  <g stroke="#d0d7de" stroke-width="1.5" fill="#f6f8fa">
+    <rect x="30" y="110" width="180" height="110" rx="10"/>
+    <rect x="255" y="110" width="180" height="110" rx="10"/>
+    <rect x="480" y="110" width="180" height="110" rx="10"/>
+    <rect x="705" y="110" width="180" height="110" rx="10"/>
+  </g>
+
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="120" y="130" font-size="13" font-weight="700" fill="#0969da">1</text>
+    <text x="120" y="158" font-size="16" font-weight="700" fill="#1f2328">open the folder</text>
+    <text x="120" y="186" font-size="11" fill="#57606a">cd node/hworlds/</text>
+    <text x="120" y="202" font-size="11" fill="#57606a">11_websocket</text>
+
+    <text x="345" y="130" font-size="13" font-weight="700" fill="#0969da">2</text>
+    <text x="345" y="158" font-size="16" font-weight="700" fill="#1f2328">install</text>
+    <text x="345" y="186" font-size="12" fill="#57606a">npm install</text>
+
+    <text x="570" y="130" font-size="13" font-weight="700" fill="#0969da">3</text>
+    <text x="570" y="158" font-size="16" font-weight="700" fill="#1f2328">start</text>
+    <text x="570" y="186" font-size="12" fill="#57606a">npm start</text>
+
+    <text x="795" y="130" font-size="13" font-weight="700" fill="#0969da">4</text>
+    <text x="795" y="158" font-size="16" font-weight="700" fill="#1f2328">open the page</text>
+    <text x="795" y="186" font-size="12" fill="#57606a">localhost:3011</text>
+  </g>
+
+  <g stroke="#57606a" stroke-width="2">
+    <line x1="212" y1="165" x2="250" y2="165" marker-end="url(#arrow)"/>
+    <line x1="437" y1="165" x2="475" y2="165" marker-end="url(#arrow)"/>
+    <line x1="662" y1="165" x2="700" y2="165" marker-end="url(#arrow)"/>
+  </g>
+
+  <text x="450" y="258" font-family="system-ui, sans-serif" font-size="14" fill="#8c959f" text-anchor="middle">The port number is different in each folder. Look in the ReadMe.md file.</text>
+</svg>

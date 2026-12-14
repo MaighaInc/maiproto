@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-label="Seven requests: five get 200, two get 429">
+  <rect width="900" height="320" fill="#ffffff"/>
+  <text x="55" y="55" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1f2328">Seven requests to /api/ping in ten seconds</text>
+
+  <!-- labels -->
+  <g font-family="system-ui, sans-serif" font-size="13" fill="#57606a" text-anchor="middle">
+    <text x="100" y="95">1</text>
+    <text x="210" y="95">2</text>
+    <text x="320" y="95">3</text>
+    <text x="430" y="95">4</text>
+    <text x="540" y="95">5</text>
+    <text x="650" y="95">6</text>
+    <text x="760" y="95">7</text>
+  </g>
+
+  <!-- 200 boxes -->
+  <g stroke="#1a7f37" stroke-width="1.8" fill="#dafbe1">
+    <rect x="55" y="110" width="90" height="90" rx="10"/>
+    <rect x="165" y="110" width="90" height="90" rx="10"/>
+    <rect x="275" y="110" width="90" height="90" rx="10"/>
+    <rect x="385" y="110" width="90" height="90" rx="10"/>
+    <rect x="495" y="110" width="90" height="90" rx="10"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#1a7f37" text-anchor="middle">
+    <text x="100" y="165">200</text>
+    <text x="210" y="165">200</text>
+    <text x="320" y="165">200</text>
+    <text x="430" y="165">200</text>
+    <text x="540" y="165">200</text>
+  </g>
+
+  <!-- 429 boxes -->
+  <g stroke="#cf222e" stroke-width="1.8" fill="#ffebe9">
+    <rect x="605" y="110" width="90" height="90" rx="10"/>
+    <rect x="715" y="110" width="90" height="90" rx="10"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#cf222e" text-anchor="middle">
+    <text x="650" y="165">429</text>
+    <text x="760" y="165">429</text>
+  </g>
+
+  <text x="55" y="240" font-family="system-ui, sans-serif" font-size="16" fill="#1a7f37">200 = the server answered</text>
+  <text x="330" y="240" font-family="system-ui, sans-serif" font-size="16" fill="#cf222e">429 = too many requests, try again later</text>
+
+  <text x="55" y="280" font-family="system-ui, sans-serif" font-size="15" fill="#57606a">Wait ten seconds. The counter resets and the next request gets a 200 again.</text>
+</svg>

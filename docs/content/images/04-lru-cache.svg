@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img" aria-label="A cache with three slots: adding a fourth key pushes the oldest key out">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect width="900" height="340" fill="#ffffff"/>
+
+  <!-- panel before -->
+  <rect x="30" y="55" width="370" height="200" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="215" y="88" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#57606a" text-anchor="middle">cache now</text>
+  <g stroke="#0969da" stroke-width="1.5" fill="#ddf4ff">
+    <rect x="55" y="130" width="100" height="70" rx="8"/>
+    <rect x="175" y="130" width="100" height="70" rx="8"/>
+    <rect x="295" y="130" width="100" height="70" rx="8"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="15" fill="#1f2328" text-anchor="middle">
+    <text x="105" y="171">key1</text>
+    <text x="225" y="171">key2</text>
+    <text x="345" y="171">key3</text>
+  </g>
+  <text x="215" y="232" font-family="system-ui, sans-serif" font-size="13" fill="#8c959f" text-anchor="middle">key1 is the oldest</text>
+
+  <!-- arrow -->
+  <line x1="410" y1="160" x2="486" y2="160" stroke="#57606a" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="448" y="185" font-family="system-ui, sans-serif" font-size="13" fill="#1f2328" text-anchor="middle">add key4</text>
+
+  <!-- panel after -->
+  <rect x="500" y="55" width="370" height="200" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="685" y="88" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#57606a" text-anchor="middle">cache after key4</text>
+  <rect x="525" y="130" width="100" height="70" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+  <g stroke="#0969da" stroke-width="1.5" fill="#ddf4ff">
+    <rect x="645" y="130" width="100" height="70" rx="8"/>
+    <rect x="765" y="130" width="100" height="70" rx="8"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="15" fill="#1f2328" text-anchor="middle">
+    <text x="575" y="171">key4</text>
+    <text x="695" y="171">key2</text>
+    <text x="815" y="171">key3</text>
+  </g>
+  <text x="685" y="232" font-family="system-ui, sans-serif" font-size="13" fill="#cf222e" text-anchor="middle">key1 left the cache</text>
+
+  <text x="450" y="300" font-family="system-ui, sans-serif" font-size="15" fill="#57606a" text-anchor="middle">Two limits: three keys, and ten seconds. A key that is too old is dropped too.</text>
+  <text x="450" y="324" font-family="system-ui, sans-serif" font-size="13" fill="#8c959f" text-anchor="middle">Ask for a dropped key and the server does the slow work again.</text>
+</svg>

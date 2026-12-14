@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img" aria-label="Two browser tabs show the same chat message, both connected to one server on port 3011">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect width="900" height="460" fill="#ffffff"/>
+
+  <!-- window A -->
+  <rect x="30" y="30" width="390" height="250" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="30" y="30" width="390" height="36" rx="10" fill="#f6f8fa"/>
+  <circle cx="52" cy="48" r="4" fill="#cf222e"/>
+  <circle cx="68" cy="48" r="4" fill="#bf8700"/>
+  <circle cx="84" cy="48" r="4" fill="#1a7f37"/>
+  <text x="102" y="53" font-family="system-ui, sans-serif" font-size="13" fill="#57606a">localhost:3011</text>
+
+  <text x="55" y="102" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#1f2328">Live chat</text>
+  <text x="55" y="130" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0a7">2</text>
+  <text x="68" y="130" font-family="system-ui, sans-serif" font-size="15" fill="#57606a">clients connected</text>
+
+  <rect x="52" y="146" width="268" height="34" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="66" y="168" font-family="system-ui, sans-serif" font-size="14" fill="#6e7781">Hello from tab A</text>
+  <rect x="330" y="146" width="62" height="34" rx="6" fill="#1f883d"/>
+  <text x="361" y="168" font-family="system-ui, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle">Send</text>
+
+  <text x="52" y="216" font-family="system-ui, sans-serif" font-size="14" fill="#1f2328">Hello from tab A</text>
+  <line x1="52" y1="232" x2="392" y2="232" stroke="#eaeef2" stroke-width="1.5"/>
+
+  <!-- window B -->
+  <rect x="480" y="30" width="390" height="250" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="480" y="30" width="390" height="36" rx="10" fill="#f6f8fa"/>
+  <circle cx="502" cy="48" r="4" fill="#cf222e"/>
+  <circle cx="518" cy="48" r="4" fill="#bf8700"/>
+  <circle cx="534" cy="48" r="4" fill="#1a7f37"/>
+  <text x="552" y="53" font-family="system-ui, sans-serif" font-size="13" fill="#57606a">localhost:3011</text>
+
+  <text x="505" y="102" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#1f2328">Live chat</text>
+  <text x="505" y="130" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0a7">2</text>
+  <text x="518" y="130" font-family="system-ui, sans-serif" font-size="15" fill="#57606a">clients connected</text>
+
+  <rect x="502" y="146" width="268" height="34" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="516" y="168" font-family="system-ui, sans-serif" font-size="14" fill="#6e7781">Type a message</text>
+  <rect x="780" y="146" width="62" height="34" rx="6" fill="#1f883d"/>
+  <text x="811" y="168" font-family="system-ui, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle">Send</text>
+
+  <text x="502" y="216" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a7f37">Hello from tab A</text>
+  <line x1="502" y1="232" x2="842" y2="232" stroke="#eaeef2" stroke-width="1.5"/>
+
+  <!-- server -->
+  <rect x="330" y="372" width="240" height="62" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="450" y="398" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1f2328" text-anchor="middle">server.js</text>
+  <text x="450" y="419" font-family="system-ui, sans-serif" font-size="14" fill="#57606a" text-anchor="middle">port 3011</text>
+
+  <line x1="225" y1="284" x2="392" y2="368" stroke="#57606a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <line x1="675" y1="284" x2="508" y2="368" stroke="#57606a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="450" y="452" font-family="system-ui, sans-serif" font-size="13" fill="#8c959f" text-anchor="middle">Each tab keeps one open connection to the server.</text>
+</svg>
